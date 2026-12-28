@@ -8,7 +8,7 @@ Open-source Zero Trust, assembled and checked. Claims are tested in the private 
 
 | Repository | What it is |
 |---|---|
-| [blackbird](https://github.com/Critical-Zero-Trust/blackbird) | An always-on zero-trust workspace for people who answer to several organisations. |
+| [blackbird](https://github.com/Critical-Zero-Trust/blackbird) | An always-on zero-trust workspace for people who answer to several organizations. |
 | [foreman](https://github.com/Critical-Zero-Trust/foreman) | A harness for several AI agents. A result is accepted only after an independent re-run. |
 | [roots](https://github.com/Critical-Zero-Trust/roots) | The infrastructure the rest runs on. |
 
